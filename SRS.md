@@ -1,4 +1,4 @@
-**Coding Standard**  
+**SRS**  
    <a href="https://github.com/BadhonDatta-git/Melodise/blob/main/resources/SRS.pdf" style="
       display: inline-block;
       padding: 8px 12px;

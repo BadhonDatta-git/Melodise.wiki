@@ -1,4 +1,3 @@
-<a href="https://git.new/FYs9A7z" style="background:#a445ed;color:white;padding:6px 12px;border-radius:8px;text-decoration:none;display:flex;align-items:center;gap:10px;">
-  <img src="https://raw.githubusercontent.com/BadhonDatta-git/Melodise/refs/heads/main/resources/Discover_Now.webp" alt="Discover Now" style="width:20px;height:20px;">
-  Discover Now
+<a href="https://git.new/FYs9A7z" style="display:inline-block;text-decoration:none;">
+  <img src="https://raw.githubusercontent.com/BadhonDatta-git/Melodise/main/resources/Discover_Now.webp" alt="Discover Now" style="border-radius:8px;width:auto;height:auto;box-shadow:0px 4px 6px rgba(0, 0, 0, 0.2);transition:transform 0.3s;">
 </a>
